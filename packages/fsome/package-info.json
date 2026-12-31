@@ -1,0 +1,51 @@
+{
+  "name": "@microfox/fsome",
+  "title": "FSOME SDK",
+  "description": "Search and enrich business contacts and companies, and find funding rounds, with the FSOME Data API.",
+  "path": "packages/fsome",
+  "dependencies": [],
+  "status": "stable",
+  "authEndpoint": "",
+  "documentation": "https://www.npmjs.com/package/@microfox/fsome",
+  "icon": "https://raw.githubusercontent.com/microfox-ai/microfox/refs/heads/main/logos/fsome.svg",
+  "constructors": [
+    {
+      "name": "createFsomeSDK",
+      "description": "Create a client for the FSOME Data API",
+      "auth": "apikey",
+      "apiType": "api_key",
+      "requiredKeys": [
+        {
+          "key": "FSOME_API_KEY",
+          "displayName": "FSOME API Key",
+          "description": "Create an API key with the `read` and `enrich` scopes in your account at https://fsome.com, then pass it as `apiKey` or set `FSOME_API_KEY`.",
+          "required": true
+        }
+      ],
+      "internalKeys": [],
+      "functionalities": [
+        "searchContacts",
+        "searchCompanies",
+        "searchFundingRounds",
+        "enrichContact",
+        "enrichCompany",
+        "getUsage"
+      ]
+    }
+  ],
+  "keyInstructions": {
+    "link": "https://fsome.com",
+    "setupInfo": "Create an API key with the `read` and `enrich` scopes in your account at https://fsome.com, then pass it as `apiKey` or set `FSOME_API_KEY`."
+  },
+  "extraInfo": [
+    "Create an API key with the `read` and `enrich` scopes in your account at https://fsome.com, then pass it as `apiKey` or set `FSOME_API_KEY`."
+  ],
+  "authType": "apikey",
+  "devDependencies": [
+    "@microfox/tsconfig",
+    "@types/node",
+    "tsup",
+    "typescript"
+  ],
+  "platformType": "tool"
+}
